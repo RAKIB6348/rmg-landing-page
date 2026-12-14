@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RMG ERP — Garment Factory Management Software for Bangladesh</title>
+  <meta name="description" content="RMG ERP is ready-made garments factory software for Bangladeshi factories: merchandising, order tracking, inventory, cutting, sewing, finishing, QC, shipment, HR and payroll.">
+
+  <!-- Bootstrap 5 (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <!-- Bootstrap Icons (CDN) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============================================================
+     NAVBAR (sticky)
+============================================================ -->
+<header class="site-header sticky-top">
+  <nav class="navbar navbar-expand-lg navbar-dark" id="mainNavbar" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand brand" href="#home" aria-label="RMG ERP home">
+        <span class="brand-mark"><i class="bi bi-scissors" aria-hidden="true"></i></span>
+        <span>RMG<span class="text-orange">ERP</span><small>Bangladesh</small></span>
+      </a>
+
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+              aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#modules">Modules</a></li>
+          <li class="nav-item"><a class="nav-link" href="#workflow">Workflow</a></li>
+          <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+            <a href="#contact" class="btn btn-brand btn-sm px-4 py-2">Book a Demo <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main>
+<!-- ============================================================
+     HERO
+============================================================ -->
+<section class="hero" id="home">
+  <div class="hero-stripes" aria-hidden="true"></div>
+  <div class="container position-relative">
+    <div class="row align-items-center g-5 pb-4">
+      <div class="col-lg-6 text-center text-lg-start">
+        <span class="hero-badge"><i class="bi bi-buildings-fill me-2" aria-hidden="true"></i>Built for Bangladeshi RMG Factories</span>
+        <h1 class="hero-title">Run Your Entire Garment Factory <span class="text-orange">From One Dashboard</span></h1>
+        <p class="hero-sub">
+          From merchandising and costing to cutting, sewing, finishing, quality control and shipment —
+          RMG ERP connects every floor, every order and every worker in real time. No more scattered Excel sheets.
+        </p>
+        <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center justify-content-lg-start mt-4">
+          <a href="#contact" class="btn btn-brand btn-lg px-4">Book a Demo <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a>
+          <a href="#modules" class="btn btn-outline-light btn-lg px-4">Explore Modules</a>
+        </div>
+        <ul class="hero-points list-unstyled d-flex flex-wrap justify-content-center justify-content-lg-start gap-3 mt-4 mb-0">
+          <li><i class="bi bi-check-circle-fill text-orange me-1" aria-hidden="true"></i> Bangla &amp; English UI</li>
+          <li><i class="bi bi-check-circle-fill text-orange me-1" aria-hidden="true"></i> Cloud or On-Premise</li>
+          <li><i class="bi bi-check-circle-fill text-orange me-1" aria-hidden="true"></i> Training in Dhaka &amp; Gazipur</li>
+        </ul>
+      </div>
+
+      <!-- Dashboard mockup (pure HTML/CSS placeholder visual) -->
+      <div class="col-lg-6">
+        <div class="dashboard-mock" role="img" aria-label="Placeholder preview of the RMG ERP production dashboard">
+          <div class="dash-topbar">
+            <span class="dash-dot bg-danger"></span><span class="dash-dot bg-warning"></span><span class="dash-dot bg-success"></span>
+            <span class="dash-title">RMG ERP — Production Overview</span>
+            <span class="badge bg-brand ms-auto">Live</span>
+          </div>
+          <div class="dash-body">
+            <div class="row g-3">
+              <div class="col-4">
+                <div class="dash-stat"><span class="dash-stat-num">1,240</span><span class="dash-stat-label">Garments Today</span></div>
+              </div>
+              <div class="col-4">
+                <div class="dash-stat"><span class="dash-stat-num text-orange">87%</span><span class="dash-stat-label">Line Efficiency</span></div>
+              </div>
+              <div class="col-4">
+                <div class="dash-stat"><span class="dash-stat-num">06</span><span class="dash-stat-label">Orders Shipped</span></div>
+              </div>
+            </div>
+
+            <div class="dash-card mt-3">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <strong class="small text-white">Sewing Line A — Order #BD-2481 (Polo Shirts)</strong>
+                <span class="small text-orange fw-bold">72%</span>
+              </div>
+              <div class="progress dash-progress" role="progressbar" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100" aria-label="Sewing line progress">
+                <div class="progress-bar" style="width:72%"></div>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mt-3 mb-2">
+                <strong class="small text-white">Cutting Floor — Order #BD-2490 (Denim Jeans)</strong>
+                <span class="small text-orange fw-bold">45%</span>
+              </div>
+              <div class="progress dash-progress" role="progressbar" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100" aria-label="Cutting progress">
+                <div class="progress-bar" style="width:45%"></div>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mt-3 mb-2">
+                <strong class="small text-white">Finishing &amp; Packing — Order #BD-2475</strong>
+                <span class="small text-orange fw-bold">91%</span>
+              </div>
+              <div class="progress dash-progress" role="progressbar" aria-valuenow="91" aria-valuemin="0" aria-valuemax="100" aria-label="Finishing progress">
+                <div class="progress-bar" style="width:91%"></div>
+              </div>
+            </div>
+
+            <div class="dash-card mt-3 d-flex align-items-center gap-3">
+              <span class="dash-icon"><i class="bi bi-exclamation-triangle-fill" aria-hidden="true"></i></span>
+              <p class="small mb-0 text-white-50">QC alert: 12 pcs flagged on Line C — inspection assigned to Quality team.</p>
+              <span class="badge bg-warning text-dark ms-auto">QC</span>
+            </div>
+          </div>
+        </div>
+        <p class="text-center text-white-50 small mt-2 mb-0"><em>* Dashboard screen shown is a placeholder mockup.</em></p>
+      </div>
+    </div>
+
+    <!-- PLACEHOLDER STATISTICS: replace with verified figures before launch -->
+    <div class="hero-stats row g-3 mt-4" aria-label="Placeholder company statistics">
+      <div class="col-6 col-lg-3">
+        <div class="stat-box">
+          <span class="stat-num"><span data-count="120">120</span>+</span>
+          <span class="stat-label">Factories Onboarded</span>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="stat-box">
+          <span class="stat-num"><span data-count="25">25</span>%</span>
+          <span class="stat-label">Average Efficiency Gain</span>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="stat-box">
+          <span class="stat-num"><span data-count="12">12</span>M+</span>
+          <span class="stat-label">Garments Tracked / Month</span>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="stat-box">
+          <span class="stat-num"><span data-count="64">64</span></span>
+          <span class="stat-label">Districts Served</span>
+        </div>
+      </div>
+    </div>
+    <p class="hero-stats-note text-center">*Placeholder statistics — replace with your verified company figures before going live.</p>
+  </div>
+  <div class="hero-divider" aria-hidden="true"></div>
+</section>
+
+<!-- ============================================================
+     MODULES (tabs — vanilla JS in js/main.js)
+============================================================ -->
+<section class="section" id="modules">
+  <div class="container">
+    <div class="section-head text-center mx-auto">
+      <span class="eyebrow"><i class="bi bi-grid-fill me-1" aria-hidden="true"></i> Modules</span>
+      <h2 class="section-title">Every Department. <span class="text-orange">One System.</span></h2>
+      <p class="text-muted">Nine fully integrated modules covering the complete readymade garments value chain — from the first costing sheet to the final shipment seal.</p>
+    </div>
+
+    <!-- Tab buttons (handled by js/main.js) -->
+    <div class="module-tabs d-flex gap-2 overflow-x-auto pb-2 mt-4" role="tablist" aria-label="ERP modules">
+      <button class="module-tab active" type="button" role="tab" aria-selected="true" data-tab="merchandising"><i class="bi bi-calculator me-2" aria-hidden="true"></i>Merchandising</button>
+      <button class="module-tab" type="button" role="tab" aria-selected="false" data-tab="order-tracking"><i class="bi bi-clipboard2-check me-2" aria-hidden="true"></i>Order Tracking</button>
+      <button class="module-tab" type="button" role="tab" aria-selected="false" data-tab="inventory"><i class="bi bi-boxes me-2" aria-hidden="true"></i>Inventory</button>
+      <button class="module-tab" type="button" role="tab" aria-selected="false" data-tab="cutting"><i class="bi bi-scissors me-2" aria-hidden="true"></i>Cutting</button>
+      <button class="module-tab" type="button" role="tab" aria-selected="false" data-tab="sewing"><i class="bi bi-diagram-3 me-2" aria-hidden="true"></i>Sewing Line</button>
+      <button class="module-tab" type="button" role="tab" aria-selected="false" data-tab="finishing"><i class="bi bi-patch-check me-2" aria-hidden="true"></i>Finishing</button>
+      <button class="module-tab" type="button" role="tab" aria-selected="false" data-tab="qc"><i class="bi bi-search-heart me-2" aria-hidden="true"></i>Quality Control</button>
+      <button class="module-tab" type="button" role="tab" aria-selected="false" data-tab="shipment"><i class="bi bi-truck me-2" aria-hidden="true"></i>Shipment</button>
+      <button class="module-tab" type="button" role="tab" aria-selected="false" data-tab="hr"><i class="bi bi-people me-2" aria-hidden="true"></i>HR &amp; Payroll</button>
+    </div>
+
+    <!-- Tab panels -->
+    <div class="module-panels mt-3">
+
+      <article class="module-panel active" data-panel="merchandising" role="tabpanel">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-7">
+            <span class="module-icon"><i class="bi bi-calculator" aria-hidden="true"></i></span>
+            <h3>Merchandising</h3>
+            <p class="text-muted">Build accurate tech packs, BOMs and costing sheets in minutes. Compare fabric, trims and CM costs against buyer price targets before you confirm an order.</p>
+            <ul class="feature-list">
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Style library, tech pack &amp; measurement chart management</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> BOM with fabric consumption, wastage &amp; trims costing</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Buyer-wise price negotiation &amp; margin tracking</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Sample development &amp; approval status tracking</li>
+            </ul>
+          </div>
+          <div class="col-lg-5"><div class="module-side"><span class="module-side-num">01</span><p><strong>Win orders with confidence.</strong><br>Know your true cost per piece before committing to a buyer price.</p></div></div>
+        </div>
+      </article>
+
+      <article class="module-panel" data-panel="order-tracking" role="tabpanel" hidden>
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-7">
+            <span class="module-icon"><i class="bi bi-clipboard2-check" aria-hidden="true"></i></span>
+            <h3>Order Tracking</h3>
+            <p class="text-muted">One live view of every buyer order — quantities, sizes, colours, delivery deadlines (ETD) and production status, so merchandisers never miss a shipment date.</p>
+            <ul class="feature-list">
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> PO-wise order, size &amp; colour breakdown</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Production plan vs. actual with delay alerts</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Buyer &amp; style performance reports</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Automated ETD reminder notifications</li>
+            </ul>
+          </div>
+          <div class="col-lg-5"><div class="module-side"><span class="module-side-num">02</span><p><strong>Never miss an ETD.</strong><br>Red-flag alerts flag at-risk orders weeks before they slip.</p></div></div>
+        </div>
+      </article>
+
+      <article class="module-panel" data-panel="inventory" role="tabpanel" hidden>
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-7">
+            <span class="module-icon"><i class="bi bi-boxes" aria-hidden="true"></i></span>
+            <h3>Inventory</h3>
+            <p class="text-muted">Control fabric rolls, yarn, dyes, buttons, zips and cartons with store-wise stock, GRN, wastage tracking and low-stock warnings tied to your production plan.</p>
+            <ul class="feature-list">
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Fabric &amp; accessories store with roll-wise tracking</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Purchase orders, GRN &amp; supplier bills</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Issue / return to production floors</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Dead-stock &amp; closing stock valuation reports</li>
+            </ul>
+          </div>
+          <div class="col-lg-5"><div class="module-side"><span class="module-side-num">03</span><p><strong>Zero stock surprises.</strong><br>See exactly how many yards remain for every running order.</p></div></div>
+        </div>
+      </article>
+
+      <article class="module-panel" data-panel="cutting" role="tabpanel" hidden>
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-7">
+            <span class="module-icon"><i class="bi bi-scissors" aria-hidden="true"></i></span>
+            <h3>Cutting</h3>
+            <p class="text-muted">Plan spreads and markers, record bundle-wise cuts by size and colour, and pass numbered bundles straight to the sewing lines.</p>
+            <ul class="feature-list">
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Marker plan &amp; fabric consumption by layer</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Bundle ticket printing with barcode / QR</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Cut quantity vs. order quantity tracking</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Rejected panel &amp; roll-shortage logging</li>
+            </ul>
+          </div>
+          <div class="col-lg-5"><div class="module-side"><span class="module-side-num">04</span><p><strong>Cut right, first time.</strong><br>Bundle tickets keep cutting and sewing in perfect sync.</p></div></div>
+        </div>
+      </article>
+
+      <article class="module-panel" data-panel="sewing" role="tabpanel" hidden>
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-7">
+            <span class="module-icon"><i class="bi bi-diagram-3" aria-hidden="true"></i></span>
+            <h3>Sewing Line</h3>
+            <p class="text-muted">Monitor every line in real time — operator-wise output, hourly targets, SAM / efficiency and bottleneck alerts, straight from the floor.</p>
+            <ul class="feature-list">
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Line planning &amp; hourly production targets</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Operator-wise piece-rate &amp; output entry</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Inline inspection &amp; defect logging</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Efficiency &amp; incentive calculation reports</li>
+            </ul>
+          </div>
+          <div class="col-lg-5"><div class="module-side"><span class="module-side-num">05</span><p><strong>See every line, live.</strong><br>Hourly output by line and operator — no end-of-day surprises.</p></div></div>
+        </div>
+      </article>
+
+      <article class="module-panel" data-panel="finishing" role="tabpanel" hidden>
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-7">
+            <span class="module-icon"><i class="bi bi-patch-check" aria-hidden="true"></i></span>
+            <h3>Finishing</h3>
+            <p class="text-muted">Trimming, ironing, folding, poly-pack and carton packing — track finished quantities against order ratios and buyer packing standards.</p>
+            <ul class="feature-list">
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Finishing output by process &amp; team</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Poly, carton &amp; packing ratio validation</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Carton numbering &amp; packing list generation</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Alter &amp; repair quantity tracking</li>
+            </ul>
+          </div>
+          <div class="col-lg-5"><div class="module-side"><span class="module-side-num">06</span><p><strong>Packed exactly to ratio.</strong><br>Automatic carton-ratio checks stop packing errors early.</p></div></div>
+        </div>
+      </article>
+
+      <article class="module-panel" data-panel="qc" role="tabpanel" hidden>
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-7">
+            <span class="module-icon"><i class="bi bi-search-heart" aria-hidden="true"></i></span>
+            <h3>Quality Control</h3>
+            <p class="text-muted">Inline, endpoint and final AQL inspections with defect-wise analysis — audit-ready reports for buyers like H&amp;M, Inditex and Walmart.</p>
+            <ul class="feature-list">
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Inline / endpoint / final inspection checklists</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> AQL 2.5 sampling &amp; pass/fail reports</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Defect analysis by operator, line &amp; process</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Photo evidence attached to inspection records</li>
+            </ul>
+          </div>
+          <div class="col-lg-5"><div class="module-side"><span class="module-side-num">07</span><p><strong>Pass every buyer audit.</strong><br>Complete, traceable QC records for every shipment.</p></div></div>
+        </div>
+      </article>
+
+      <article class="module-panel" data-panel="shipment" role="tabpanel" hidden>
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-7">
+            <span class="module-icon"><i class="bi bi-truck" aria-hidden="true"></i></span>
+            <h3>Shipment</h3>
+            <p class="text-muted">Plan shipments, prepare commercial invoices, packing lists and export documents, and track containers from factory gate to port vessel.</p>
+            <ul class="feature-list">
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Shipment plan, container &amp; CBM calculation</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Commercial invoice &amp; packing list printing</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> LC / UD documentation tracking</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Export proceeds &amp; shipment status reports</li>
+            </ul>
+          </div>
+          <div class="col-lg-5"><div class="module-side"><span class="module-side-num">08</span><p><strong>Ship on schedule.</strong><br>Documents generated from real packing data — zero retyping.</p></div></div>
+        </div>
+      </article>
+
+      <article class="module-panel" data-panel="hr" role="tabpanel" hidden>
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-7">
+            <span class="module-icon"><i class="bi bi-people" aria-hidden="true"></i></span>
+            <h3>HR &amp; Payroll</h3>
+            <p class="text-muted">Worker profiles, attendance from biometric / RFID devices, leave, overtime and Bangladesh labour-law compliant payroll — paid right, every month.</p>
+            <ul class="feature-list">
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Employee master data &amp; ID card printing</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Attendance device sync, leave &amp; overtime rules</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Payroll with festival bonus &amp; deductions</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i> Salary sheets for bank &amp; mobile banking (bKash)</li>
+            </ul>
+          </div>
+          <div class="col-lg-5"><div class="module-side"><span class="module-side-num">09</span><p><strong>Payroll without the panic.</strong><br>Attendance to payslip in a few clicks, compliant by default.</p></div></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     PRODUCTION WORKFLOW TIMELINE
+============================================================ -->
+<section class="section section-alt" id="workflow">
+  <div class="container">
+    <div class="section-head text-center mx-auto">
+      <span class="eyebrow"><i class="bi bi-diagram-2 me-1" aria-hidden="true"></i> Workflow</span>
+      <h2 class="section-title">From Order to Shipment, <span class="text-orange">Step by Step</span></h2>
+      <p class="text-muted">RMG ERP follows the exact production flow of a Bangladeshi garment factory — every handover is recorded, every quantity is traceable.</p>
+    </div>
+
+    <ol class="workflow-timeline list-unstyled">
+      <li class="workflow-step">
+        <span class="workflow-dot"><i class="bi bi-calculator" aria-hidden="true"></i></span>
+        <div class="workflow-card">
+          <span class="workflow-step-no">Step 01</span>
+          <h3>Merchandising &amp; Costing</h3>
+          <p>Tech pack received, BOM prepared and costing finalised with the buyer.</p>
+        </div>
+      </li>
+      <li class="workflow-step">
+        <span class="workflow-dot"><i class="bi bi-file-text" aria-hidden="true"></i></span>
+        <div class="workflow-card">
+          <span class="workflow-step-no">Step 02</span>
+          <h3>Order Confirmation</h3>
+          <p>PO booked, delivery timeline locked and production plan created.</p>
+        </div>
+      </li>
+      <li class="workflow-step">
+        <span class="workflow-dot"><i class="bi bi-boxes" aria-hidden="true"></i></span>
+        <div class="workflow-card">
+          <span class="workflow-step-no">Step 03</span>
+          <h3>Fabric &amp; Accessories</h3>
+          <p>POs issued to suppliers, fabric received (GRN) and issued to cutting.</p>
+        </div>
+      </li>
+      <li class="workflow-step">
+        <span class="workflow-dot"><i class="bi bi-scissors" aria-hidden="true"></i></span>
+        <div class="workflow-card">
+          <span class="workflow-step-no">Step 04</span>
+          <h3>Cutting</h3>
+          <p>Markers planned, bundles cut and numbered tickets sent to sewing.</p>
+        </div>
+      </li>
+      <li class="workflow-step">
+        <span class="workflow-dot"><i class="bi bi-diagram-3" aria-hidden="true"></i></span>
+        <div class="workflow-card">
+          <span class="workflow-step-no">Step 05</span>
+          <h3>Sewing Line</h3>
+          <p>Operators sew to hourly targets with inline quality checks.</p>
+        </div>
+      </li>
+      <li class="workflow-step">
+        <span class="workflow-dot"><i class="bi bi-patch-check" aria-hidden="true"></i></span>
+        <div class="workflow-card">
+          <span class="workflow-step-no">Step 06</span>
+          <h3>Finishing</h3>
+          <p>Trimming, ironing, folding and packing into cartons.</p>
+        </div>
+      </li>
+      <li class="workflow-step">
+        <span class="workflow-dot"><i class="bi bi-search-heart" aria-hidden="true"></i></span>
+        <div class="workflow-card">
+          <span class="workflow-step-no">Step 07</span>
+          <h3>QC Inspection</h3>
+          <p>Final AQL inspection passed before goods are sealed for export.</p>
+        </div>
+      </li>
+      <li class="workflow-step">
+        <span class="workflow-dot"><i class="bi bi-truck" aria-hidden="true"></i></span>
+        <div class="workflow-card">
+          <span class="workflow-step-no">Step 08</span>
+          <h3>Shipment</h3>
+          <p>Container stuffed, documents prepared and goods dispatched.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================================================
+     PRICING (monthly/yearly toggle — js/main.js)
+============================================================ -->
+<section class="section" id="pricing">
+  <div class="container">
+    <div class="section-head text-center mx-auto">
+      <span class="eyebrow"><i class="bi bi-tags me-1" aria-hidden="true"></i> Pricing</span>
+      <h2 class="section-title">Simple Pricing in <span class="text-orange">Taka (BDT)</span></h2>
+      <p class="text-muted">No hidden charges. All plans include setup assistance and user training in Bangla.</p>
+    </div>
+
+    <!-- Billing toggle -->
+    <div class="pricing-toggle d-flex align-items-center justify-content-center gap-3 mt-4">
+      <span class="fw-semibold" id="labelMonthly">Monthly</span>
+      <div class="form-switch form-switch-lg">
+        <input class="form-check-input" type="checkbox" id="billingToggle" role="switch" aria-label="Toggle yearly billing" aria-checked="false">
+      </div>
+      <span class="fw-semibold text-muted" id="labelYearly">Yearly <span class="badge bg-brand">Save 20%</span></span>
+    </div>
+    <p class="text-center text-muted small mt-2" id="billingNote">Billed monthly. Switch to yearly to save 20%.</p>
+
+    <div class="row g-4 mt-3 align-items-stretch justify-content-center">
+      <!-- Basic -->
+      <div class="col-md-6 col-lg-4 d-flex">
+        <div class="price-card w-100">
+          <h3 class="price-name">Basic</h3>
+          <p class="price-tagline">For small &amp; mid-size units getting off Excel</p>
+          <p class="price-amount">
+            <span class="currency">৳</span><span class="amount" data-monthly="10,000" data-yearly="8,000">10,000</span>
+            <span class="period">/ month</span>
+          </p>
+          <p class="price-billing-note" data-monthly-note="Billed monthly" data-yearly-note="Billed yearly — ৳96,000 / year">Billed monthly</p>
+          <ul class="price-features">
+            <li><i class="bi bi-check-lg" aria-hidden="true"></i> Up to 100 workers</li>
+            <li><i class="bi bi-check-lg" aria-hidden="true"></i> Merchandising &amp; Costing</li>
+            <li><i class="bi bi-check-lg" aria-hidden="true"></i> Order Tracking</li>
+            <li><i class="bi bi-check-lg" aria-hidden="true"></i> Inventory (Fabric &amp; Trims)</li>
+            <li><i class="bi bi-check-lg" aria-hidden="true"></i> Basic HR &amp; Attendance</li>
+            <li class="disabled"><i class="bi bi-x-lg" aria-hidden="true"></i> Production floor tracking</li>
+            <li class="disabled"><i class="bi bi-x-lg" aria-hidden="true"></i> QC &amp; Shipment modules</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline-brand w-100 mt-auto">Start with Basic</a>
+        </div>
+      </div>
+
+      <!-- Professional (popular) -->
+      <div class="col-md-6 col-lg-4 d-flex">
+        <div class="price-card popular w-100">
+          <span class="popular-badge">Most Popular</span>
+          <h3 class="price-name">Professional</h3>
+          <p class="price-tagline">For factories running complete production floors</p>
+          <p class="price-amount">
+            <span class="currency">৳</span><span class="amount" data-monthly="25,000" data-yearly="20,000">25,000</span>
+            <span class="period">/ month</span>
+          </p>
+          <p class="price-billing-note" data-monthly-note="Billed monthly" data-yearly-note="Billed yearly — ৳240,000 / year">Billed monthly</p>
+          <ul class="price-features">
+            <li><i class="bi bi-check-lg" aria-hidden="true"></i> Up to 500 workers</li>
+            <li><i class="bi bi-check-lg" aria-hidden="true"></i> Everything in Basic</li>
+            <li><i class="bi bi-check-lg" aria-hidden="true"></i> Cutting, Sewing &amp; Finishing tracking</li>
+            <li><i class="bi bi-check-lg" aria-hidden="true"></i> Quality Control (AQL) module</li>
+            <li><i class="bi bi-check-lg" aria-hidden="true"></i> Shipment &amp; export documents</li>
+            <li><i class="bi bi-check-lg" aria-hidden="true"></i> Full HR &amp; Payroll</li>
+            <li><i class="bi bi-check-lg" aria-hidden="true"></i> Priority support (phone &amp; WhatsApp)</li>
+          </ul>
+          <a href="#contact" class="btn btn-brand w-100 mt-auto">Start with Professional</a>
+        </div>
+      </div>
+
+      <!-- Enterprise -->
+      <div class="col-md-6 col-lg-4 d-flex">
+        <div class="price-card w-100">
+          <h3 class="price-name">Enterprise</h3>
+          <p class="price-tagline">For groups, buying houses &amp; large composites</p>
+          <p class="price-amount">
+            <span class="amount custom">Custom</span>
+          </p>
+          <p class="price-billing-note">Tailored quote for your factory group</p>
+          <ul class="price-features">
+            <li><i class="bi bi-check-lg" aria-hidden="true"></i> Unlimited workers &amp; units</li>
+            <li><i class="bi bi-check-lg" aria-hidden="true"></i> Everything in Professional</li>
+            <li><i class="bi bi-check-lg" aria-hidden="true"></i> Multi-factory / multi-unit consolidation</li>
+            <li><i class="bi bi-check-lg" aria-hidden="true"></i> On-premise server deployment</li>
+            <li><i class="bi bi-check-lg" aria-hidden="true"></i> Buyer portal &amp; API integration</li>
+            <li><i class="bi bi-check-lg" aria-hidden="true"></i> Dedicated account manager</li>
+            <li><i class="bi bi-check-lg" aria-hidden="true"></i> 99.9% uptime SLA</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline-brand w-100 mt-auto">Contact Sales</a>
+        </div>
+      </div>
+    </div>
+
+    <p class="text-center text-muted small mt-4 mb-0">
+      <i class="bi bi-shield-check text-orange me-1" aria-hidden="true"></i>
+      Prices in Bangladeshi Taka (BDT), excluding VAT. Yearly plan = 20% discount applied to the monthly rate. 14-day free pilot available.
+    </p>
+  </div>
+</section>
+
+<!-- ============================================================
+     TESTIMONIALS — PLACEHOLDERS
+     Replace names, factory names, photos and quotes with real
+     customer testimonials before launch.
+============================================================ -->
+<section class="section section-alt" id="testimonials">
+  <div class="container">
+    <div class="section-head text-center mx-auto">
+      <span class="eyebrow"><i class="bi bi-chat-quote me-1" aria-hidden="true"></i> Testimonials</span>
+      <h2 class="section-title">Loved by Garment <span class="text-orange">Factory Teams</span></h2>
+      <p class="text-muted">What factory owners, merchandisers and production managers say about RMG ERP.</p>
+    </div>
+
+    <div class="row g-4 mt-3">
+      <!-- PLACEHOLDER testimonial 1 -->
+      <div class="col-md-6 col-lg-4 d-flex">
+        <figure class="testimonial-card w-100">
+          <span class="placeholder-tag">Placeholder</span>
+          <div class="stars" aria-label="5 out of 5 stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+          <blockquote>“[Placeholder quote: e.g. Since moving from Excel to RMG ERP, our merchandising team prepares costing sheets in half the time and we finally track every order from cutting to carton in one place.]”</blockquote>
+          <figcaption class="d-flex align-items-center gap-3 mt-auto">
+            <span class="avatar" aria-hidden="true">?</span>
+            <span><strong>[Full Name]</strong><br><small class="text-muted">[Position], [Factory Name, Location — e.g. Gazipur]</small></span>
+          </figcaption>
+        </figure>
+      </div>
+      <!-- PLACEHOLDER testimonial 2 -->
+      <div class="col-md-6 col-lg-4 d-flex">
+        <figure class="testimonial-card w-100">
+          <span class="placeholder-tag">Placeholder</span>
+          <div class="stars" aria-label="5 out of 5 stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+          <blockquote>“[Placeholder quote: e.g. The sewing-line dashboard shows hourly output by line. We spotted bottlenecks the same day and raised our efficiency within one season.]”</blockquote>
+          <figcaption class="d-flex align-items-center gap-3 mt-auto">
+            <span class="avatar" aria-hidden="true">?</span>
+            <span><strong>[Full Name]</strong><br><small class="text-muted">[Position], [Factory Name, Location — e.g. Ashulia, Savar]</small></span>
+          </figcaption>
+        </figure>
+      </div>
+      <!-- PLACEHOLDER testimonial 3 -->
+      <div class="col-md-6 col-lg-4 d-flex">
+        <figure class="testimonial-card w-100">
+          <span class="placeholder-tag">Placeholder</span>
+          <div class="stars" aria-label="5 out of 5 stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+          <blockquote>“[Placeholder quote: e.g. Payroll used to take our HR team a week. With attendance synced from biometric devices, salary sheets are ready in an afternoon — and always correct.]”</blockquote>
+          <figcaption class="d-flex align-items-center gap-3 mt-auto">
+            <span class="avatar" aria-hidden="true">?</span>
+            <span><strong>[Full Name]</strong><br><small class="text-muted">[Position], [Factory Name, Location — e.g. Narayanganj]</small></span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+    <p class="text-center text-muted small mt-4 mb-0">*Testimonials above are clearly marked placeholders. Replace with verified customer quotes, names and photos before publishing.</p>
+  </div>
+</section>
+
+<!-- ============================================================
+     FAQ (Bootstrap accordion)
+============================================================ -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-head text-center mx-auto">
+      <span class="eyebrow"><i class="bi bi-question-circle me-1" aria-hidden="true"></i> FAQ</span>
+      <h2 class="section-title">Frequently Asked <span class="text-orange">Questions</span></h2>
+      <p class="text-muted">Everything Bangladeshi factory owners usually ask before switching to RMG ERP.</p>
+    </div>
+
+    <div class="accordion faq-accordion mx-auto mt-4" id="faqAccordion">
+      <div class="accordion-item">
+        <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">How long does implementation take?</button></h3>
+        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">Most single-unit factories go live in <strong>2–4 weeks</strong>: data migration from Excel, user setup, floor-wise configuration and staff training. Larger composite groups with multiple units typically take 4–8 weeks and are handled by a dedicated implementation team.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">Can RMG ERP run on our own server, or is it cloud-only?</button></h3>
+        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">Both. The <strong>Professional plan runs on our secure cloud</strong> (accessible anywhere with internet), while <strong>Enterprise</strong> can be deployed on your own on-premise server with full data control. Daily automated backups are included either way.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">Does it support Bangla and our local payroll rules?</button></h3>
+        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">Yes. The interface is available in <strong>English and Bangla</strong>, and HR &amp; Payroll follows Bangladesh labour rules — overtime, festival bonuses (Eid-ul-Fitr / Eid-ul-Adha), leave and deductions — with salary sheets ready for bank or bKash disbursement.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">Can you migrate our existing Excel / Tally data?</button></h3>
+        <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">Yes — we migrate styles, buyers, suppliers, inventory balances, worker records and running orders from Excel, Tally or your previous software. Historical production data can also be imported so reports are complete from day one.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">What training and support do we get after go-live?</button></h3>
+        <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">Every plan includes <strong>role-wise training</strong> for merchandisers, store, floor and HR teams (on-site in the Dhaka industrial belt or online), plus a <strong>self-help manual and video library in Bangla</strong>. Professional and Enterprise plans add priority phone / WhatsApp support during factory hours.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6" aria-expanded="false" aria-controls="faq6">Can we try it before paying?</button></h3>
+        <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">Yes. <strong>Book a demo</strong> and we will run a personalised walkthrough using a sample garment order. Eligible factories can also start with a <strong>14-day free pilot</strong> on live data before choosing a plan.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CTA STRIP
+============================================================ -->
+<section class="cta-strip">
+  <div class="container text-center">
+    <h2>Ready to Replace Excel With One System?</h2>
+    <p>Book a free demo and see RMG ERP running your own order — from costing to shipment — in under 30 minutes.</p>
+    <a href="#contact" class="btn btn-brand btn-lg px-5 mt-2">Book a Demo <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a>
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTACT / BOOK A DEMO FORM (validated in js/main.js)
+============================================================ -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="section-head text-center mx-auto">
+      <span class="eyebrow"><i class="bi bi-envelope me-1" aria-hidden="true"></i> Contact</span>
+      <h2 class="section-title">Book Your <span class="text-orange">Free Demo</span></h2>
+      <p class="text-muted">Fill in the form and our Dhaka team will call you back within one working day.</p>
+    </div>
+
+    <div class="row g-4 mt-3">
+      <!-- Contact info -->
+      <div class="col-lg-4">
+        <div class="contact-info h-100">
+          <h3>Talk to Sales</h3>
+          <p class="text-white-50">Prefer to talk first? Reach us directly — we reply in Bangla or English.</p>
+          <ul class="list-unstyled contact-list">
+            <!-- PLACEHOLDER contact details: replace with real details -->
+            <li><i class="bi bi-telephone" aria-hidden="true"></i> <span><strong>Phone / WhatsApp</strong><br>+880 1XXX-XXXXXX <small class="text-white-50">(placeholder)</small></span></li>
+            <li><i class="bi bi-envelope" aria-hidden="true"></i> <span><strong>Email</strong><br>sales@yourcompany.com.bd <small class="text-white-50">(placeholder)</small></span></li>
+            <li><i class="bi bi-geo-alt" aria-hidden="true"></i> <span><strong>Office</strong><br>[Placeholder: House/Road, Uttara, Dhaka-1230, Bangladesh]</span></li>
+            <li><i class="bi bi-clock" aria-hidden="true"></i> <span><strong>Support Hours</strong><br>Sat–Thu, 9:00 AM – 6:00 PM (BST)</span></li>
+          </ul>
+          <hr class="border-secondary">
+          <p class="small text-white-50 mb-0"><i class="bi bi-shield-check text-orange me-1" aria-hidden="true"></i> Your information is used only to arrange your demo. No spam, ever.</p>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="col-lg-8">
+        <form id="demoForm" class="demo-form" novalidate>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="fieldName" class="form-label">Full Name <span class="text-danger">*</span></label>
+              <input type="text" class="form-control" id="fieldName" name="name" placeholder="e.g. Md. Rahim Uddin" required minlength="3">
+              <div class="invalid-feedback">Please enter your full name (at least 3 characters).</div>
+            </div>
+            <div class="col-md-6">
+              <label for="fieldFactory" class="form-label">Factory / Company Name <span class="text-danger">*</span></label>
+              <input type="text" class="form-control" id="fieldFactory" name="factory" placeholder="e.g. ABC Garments Ltd." required minlength="3">
+              <div class="invalid-feedback">Please enter your factory or company name.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="fieldPhone" class="form-label">Mobile Number <span class="text-danger">*</span></label>
+              <input type="tel" class="form-control" id="fieldPhone" name="phone" placeholder="e.g. 01712-345678" required>
+              <div class="invalid-feedback">Please enter a valid Bangladeshi mobile number (e.g. 01712-345678).</div>
+            </div>
+            <div class="col-md-6">
+              <label for="fieldEmail" class="form-label">Work Email <span class="text-danger">*</span></label>
+              <input type="email" class="form-control" id="fieldEmail" name="email" placeholder="you@factory.com" required>
+              <div class="invalid-feedback">Please enter a valid email address.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="fieldSize" class="form-label">Factory Size <span class="text-danger">*</span></label>
+              <select class="form-select" id="fieldSize" name="size" required>
+                <option value="" selected disabled>Select worker count…</option>
+                <option value="1-100">1 – 100 workers (Basic)</option>
+                <option value="101-500">101 – 500 workers (Professional)</option>
+                <option value="500+">500+ workers / Group (Enterprise)</option>
+              </select>
+              <div class="invalid-feedback">Please select your factory size.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="fieldModule" class="form-label">Module You're Most Interested In</label>
+              <select class="form-select" id="fieldModule" name="module">
+                <option value="" selected>All modules / Not sure yet</option>
+                <option>Merchandising</option>
+                <option>Order Tracking</option>
+                <option>Inventory</option>
+                <option>Cutting</option>
+                <option>Sewing Line</option>
+                <option>Finishing</option>
+                <option>Quality Control</option>
+                <option>Shipment</option>
+                <option>HR &amp; Payroll</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <label for="fieldMessage" class="form-label">Message</label>
+              <textarea class="form-control" id="fieldMessage" name="message" rows="4" placeholder="Tell us about your factory — products you make, buyers you work with, or anything you'd like to see in the demo…"></textarea>
+            </div>
+          </div>
+
+          <div class="alert alert-success d-none mt-4" id="formSuccess" role="status">
+            <i class="bi bi-check-circle-fill me-2" aria-hidden="true"></i>
+            <strong>Thank you!</strong> Your demo request has been received. Our sales team will contact you within one working day. <span class="text-muted">(Demo form — connect it to your CRM/email before launch.)</span>
+          </div>
+
+          <button type="submit" class="btn btn-brand btn-lg w-100 mt-4">
+            <i class="bi bi-calendar-check me-2" aria-hidden="true"></i>Request Demo
+          </button>
+          <p class="text-muted small text-center mt-2 mb-0">Fields marked <span class="text-danger">*</span> are required.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============================================================
+     FOOTER
+============================================================ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4 py-5">
+      <div class="col-md-6 col-lg-4">
+        <a class="brand footer-brand text-decoration-none" href="#home">
+          <span class="brand-mark"><i class="bi bi-scissors" aria-hidden="true"></i></span>
+          <span>RMG<span class="text-orange">ERP</span><small>Bangladesh</small></span>
+        </a>
+        <p class="text-white-50 small mt-3">Complete garment factory management software for Bangladesh — merchandising to shipment, in Taka-priced plans with Bangla training.</p>
+        <div class="footer-social d-flex gap-2 mt-3">
+          <a href="#" aria-label="Facebook (placeholder link)"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+          <a href="#" aria-label="LinkedIn (placeholder link)"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+          <a href="#" aria-label="YouTube (placeholder link)"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+          <a href="#" aria-label="WhatsApp (placeholder link)"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h4>Modules</h4>
+        <ul class="footer-links">
+          <li><a href="#modules">Merchandising</a></li>
+          <li><a href="#modules">Order Tracking</a></li>
+          <li><a href="#modules">Inventory</a></li>
+          <li><a href="#modules">Cutting</a></li>
+          <li><a href="#modules">Sewing Line</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h4>More Modules</h4>
+        <ul class="footer-links">
+          <li><a href="#modules">Finishing</a></li>
+          <li><a href="#modules">Quality Control</a></li>
+          <li><a href="#modules">Shipment</a></li>
+          <li><a href="#modules">HR &amp; Payroll</a></li>
+          <li><a href="#workflow">Workflow</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h4>Company</h4>
+        <ul class="footer-links">
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Book a Demo</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h4>Contact</h4>
+        <ul class="footer-links">
+          <li>+880 1XXX-XXXXXX</li>
+          <li>sales@yourcompany.com.bd</li>
+          <li>Uttara, Dhaka-1230</li>
+          <li class="text-white-50 small">(placeholder details)</li>
+        </ul>
+      </div>
+    </div>
+    <hr class="border-secondary my-0">
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 py-3 footer-bottom">
+      <p class="mb-0 small">© <span id="currentYear">2026</span> RMG ERP Bangladesh. All rights reserved.</p>
+      <p class="mb-0 small text-white-50">Made for the RMG industry of Bangladesh <i class="bi bi-heart-fill text-orange" aria-hidden="true"></i></p>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to top -->
+<button type="button" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+
+<!-- Bootstrap 5 JS (CDN) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
